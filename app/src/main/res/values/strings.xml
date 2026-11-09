@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriveVision</string>
+    <string name="camera_permission_denied">Camera permission is required for detection.</string>
+    <string name="overlay_description">Detected objects, drivable area and lane markings</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple road + lane icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#66BB6A" android:pathData="M48,30 L60,30 L80,78 L28,78 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M53,34 L55,34 L56,44 L52,44 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M52,50 L56,50 L57,62 L51,62 Z" />
+    <path android:fillColor="#F44336" android:pathData="M47,31 L49,31 L31,77 L28,77 Z" />
+    <path android:fillColor="#F44336" android:pathData="M59,31 L61,31 L80,77 L77,77 Z" />
+</vector>
